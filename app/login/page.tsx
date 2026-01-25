@@ -20,8 +20,8 @@ export default function Login() {
           }}
         >
           <input
-            type="email"
-            placeholder="Email"
+            type=""
+            placeholder="Usuario"
             className="w-full p-3 rounded bg-zinc-700 outline-none focus:ring-2 focus:ring-blue-600"
           />
 
